@@ -4,8 +4,8 @@ Investigation of a simulated phishing attack performed in the TryHackMe "Phishin
 
 The investigation covers:
 
-Phishing email analysis
-PowerShell activity
-Network share access
+Phishing email analysis,
+PowerShell activity,
+Network share access,
 Data collection and staging
 Suspected DNS-based exfiltration
